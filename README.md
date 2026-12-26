@@ -102,6 +102,6 @@ This Power BI project demonstrates the comprehensive process of extracting, mode
 
 
 ## 📫Contact Me
-- **Email**: [a.a.mohamad@hotmail.com](mailto:a.a.mohamad@hotmail.com)
+- **Email**: [abdelrhman.a.mohamad@gmail.com](mailto:abdelrhman.a.mohamad@gmail.com)
 - **LinkedIn**: [AbdEl-Rhman Ashraf Mohamad](https://www.linkedin.com/in/abdelrhmanmohamad/)
 - **Kaggle**: [Kaggle Portfolio](https://www.kaggle.com/abdelrhmanashrafm)
