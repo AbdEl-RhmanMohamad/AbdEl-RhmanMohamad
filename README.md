@@ -1,4 +1,4 @@
-## Hi there 👋 I'M AbdEl-Rhman Ashraf Mohamad - Junior  Business Intelligence Developer
+## Hi there 👋 I'm AbdEl-Rhman Ashraf Mohamad - Data Engineer | ETL & Data Integration | Data Analysis & Visualization
 
 <!--
 **AbdEl-RhmanMohamad/AbdEl-RhmanMohamad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 # 
 
 # 🔭About Me:
-I am a fresh BI developer aiming to start my career in the data analytics field. I am skilled in data extraction and manipulation using SQL, and have good knowledge of databases, data warehousing, ETL, Python, and statistical methods. Familiar with data analysis and reporting tools such as SSRS, I develop Ad-hoc reports and transform raw data into relevant reports and dashboards using Power BI and Tableau to provide actionable insights for businesses. I am dedicated to utilizing my analytical talents and a proactive learning approach to contribute to data-driven decision-making.
+I am a Data Engineer specializing in ETL and data integration with Talend and SQL, building data pipelines, data warehouses, and CDC/streaming workflows, with Tableau Server administration experience. I also have strong skills in data analysis and data visualization in Power BI and Tableau, transforming raw data into relevant reports and dashboards that provide actionable insights for businesses. Qlik Talend Core Data Integration Certified Developer; previously Microsoft Certified Fabric Analytics Engineer Associate.
 
 ## 👨‍💻 Professional Experience
 ### Power BI Developer (Professional Training)
@@ -29,6 +29,17 @@ Information Technology Institute (ITI) | May 2024 – Present, Egypt
 
 
 ## :mag_right: Projects
+
+### **Data Engineering (Talend)**
+
+#### Talend Medallion Data Warehouse [here](https://github.com/AbdEl-RhmanMohamad/talend-medallion-data-warehouse)
+- Bronze/Silver/Gold medallion pipeline in Talend with SQL Server: ingestion, data-quality checks, deduplication, SCD Type 2, and Gold analytics summaries.
+
+#### Talend Features Preview [here](https://github.com/AbdEl-RhmanMohamad/talend-features-preview)
+- Talend feature demos: multi-source joins with lookup rejects, schema compliance, positional file processing, and file lifecycle control.
+
+#### Talend Kafka Streaming CDC [here](https://github.com/AbdEl-RhmanMohamad/talend-kafka-streaming-cdc)
+- End-to-end CDC streaming: PostgreSQL CDC to Kafka to a Spark Streaming consumer loading a PostgreSQL target.
 
 ### **Power BI**
 
@@ -73,7 +84,7 @@ This Power BI project demonstrates the comprehensive process of extracting, mode
 
 
 ## :scroll: Courses and Certificates
-- **Microsoft Certified: Fabric Analytics Engineer Associate** | Jun 2024 – Jun 2025
+- **Microsoft Certified: Fabric Analytics Engineer Associate** (previously certified) | Jun 2024 – Jun 2025
 - **Microsoft Power BI Data Analyst Professional Certificate** | Sep 2023 – Apr 2024
 - **Google Data Analytics Professional Certificate** | Jul 2022 – Aug 2023
 - **Google Advanced Data Analytics Professional Certificate** | May 2023 – Aug 2023
@@ -87,12 +98,10 @@ This Power BI project demonstrates the comprehensive process of extracting, mode
 
 
 ## :hammer_and_wrench: Skills
-- Excel, Microsoft SQL Server, SQL, Database, Data Warehouse, SSIS, SSRS, SSAS, Microsoft Fabric, Power BI, Tableau, Python, Data Analysis, Communication Skills, Problem-Solving
+- Talend, ETL/ELT, CDC, Data Integration, SQL, Microsoft SQL Server, PostgreSQL, Kafka, Database, Data Warehouse, Tableau Server, SSIS, SSRS, SSAS, Microsoft Fabric, Power BI, Tableau, Excel, Data Analysis, Data Visualization, Communication Skills, Problem-Solving
 
 
 ## 📫Contact Me
-- **Email**: [a.a.mohamad@hotmail.com](a.a.mohamad@hotmail.com)
+- **Email**: [a.a.mohamad@hotmail.com](mailto:a.a.mohamad@hotmail.com)
 - **LinkedIn**: [AbdEl-Rhman Ashraf Mohamad](https://www.linkedin.com/in/abdelrhmanmohamad/)
-- **Phone**: 01210234321
-- **NovyPro**: [NovyPro Portfolio](https://www.novypro.com/profile_projects/abdel-rhmanashraf)
 - **Kaggle**: [Kaggle Portfolio](https://www.kaggle.com/abdelrhmanashrafm)
