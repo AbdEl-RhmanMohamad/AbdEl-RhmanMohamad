@@ -33,13 +33,23 @@ Information Technology Institute (ITI) | May 2024 – Present, Egypt
 ### **Data Engineering (Talend)**
 
 #### Talend Medallion Data Warehouse [here](https://github.com/AbdEl-RhmanMohamad/talend-medallion-data-warehouse)
-- Bronze/Silver/Gold medallion pipeline in Talend with SQL Server: ingestion, data-quality checks, deduplication, SCD Type 2, and Gold analytics summaries.
+This Talend project demonstrates building a complete Bronze → Silver → Gold medallion data warehouse for e-commerce data in SQL Server. Key points include:
+
+1. **Bronze Ingestion**: Ingested transaction CSV files with schema compliance checks and reject handling, and enriched customer data using a REST API call.
+2. **Silver Transformation**: Cleaned and deduplicated data, applied data-quality rules with a quality log, and forward-filled daily currency rates.
+3. **SCD Type 2**: Implemented slowly changing dimension Type 2 on the customer dimension to track historical changes.
+4. **Gold Analytics**: Built daily and monthly sales summaries and top-10 customers reports with currency conversion to EGP.
+5. **Incremental Load**: Added an idempotent incremental load so re-running does not duplicate data.
 
 #### Talend Features Preview [here](https://github.com/AbdEl-RhmanMohamad/talend-features-preview)
-- Talend feature demos: multi-source joins with lookup rejects, schema compliance, positional file processing, and file lifecycle control.
+- **Joining Data Sources**: Joined multiple file sources in tMap with lookup rejects and schema compliance checks.
+- **Positional File Processing**: Parsed fixed-width positional files into structured records.
+- **File Lifecycle Control**: Automated file transfer and archiving with FTP and SSH.
 
 #### Talend Kafka Streaming CDC [here](https://github.com/AbdEl-RhmanMohamad/talend-kafka-streaming-cdc)
-- End-to-end CDC streaming: PostgreSQL CDC to Kafka to a Spark Streaming consumer loading a PostgreSQL target.
+- **Change Data Capture**: Captured customer changes from PostgreSQL using Talend CDC in a continuous loop.
+- **Kafka Producer**: Serialized changes to XML and produced them to an Apache Kafka topic.
+- **Streaming Consumer**: Consumed the topic with a Spark Streaming job, extracted XML fields, and loaded a PostgreSQL target table.
 
 ### **Power BI**
 
