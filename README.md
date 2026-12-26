@@ -94,12 +94,12 @@ This Power BI project demonstrates the comprehensive process of extracting, mode
 
 
 ## :scroll: Courses and Certificates
-- **Microsoft Certified: Fabric Analytics Engineer Associate** (previously certified) | Jun 2024 – Jun 2025
+- **Qlik Talend Core Data Integration Certified Developer** [here](https://www.credly.com/badges/299acd56-28a5-49fc-8e05-e3368693200f/) | Oct 2026 – Oct 2028
+- **Microsoft Certified: Fabric Analytics Engineer Associate** [here](https://learn.microsoft.com/en-us/users/abdelrhmanmohamad-3473/credentials/195f50b9c1ac1af3) | Jun 2024 – Jun 2025
 - **Microsoft Power BI Data Analyst Professional Certificate** | Sep 2023 – Apr 2024
-- **Google Data Analytics Professional Certificate** | Jul 2022 – Aug 2023
+- **Google Data Analytics Professional Certificate** [here](https://www.credly.com/badges/b1683a4c-3098-4d29-9ef7-3c851e84d1a6/) | Jul 2022 – Aug 2023
 - **Google Advanced Data Analytics Professional Certificate** | May 2023 – Aug 2023
-- **Data Analysis Professional Nanodegree Program - FWD Scholarship** | Feb 2021 – Mar 2021
-
+- **Data Analysis Professional Nanodegree Program - FWD Scholarship** [here](https://www.udacity.com/certificate/KRHDCVCE) | Feb 2021 – Mar 2021
 
 ## :man_student: Education
 - **High Education Initiative Scholarships, The USAID and AmidEast** | Sep 2015 – Nov 2020, Egypt
