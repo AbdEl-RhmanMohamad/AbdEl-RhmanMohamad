@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 # 
 
 # 🔭About Me:
-I am a Data Engineer building end-to-end data pipelines and data warehouses for banking and enterprise clients: ETL/ELT design, incremental loads, Change Data Capture (CDC), SCD Type 2, data quality and reject handling, medallion architecture (Bronze/Silver/Gold), and streaming ingestion with Kafka. My core stack is SQL, Talend (Qlik Talend Core Certified), and Tableau Server administration (high-availability clusters), with Airflow, Docker, and Alteryx in my toolkit — the engineering patterns transfer across tools, from GUI ETL to code-based pipelines. I also bring strong BI delivery experience in Tableau and Power BI, turning raw data into dashboards that drive decisions.
+I am a Data Engineer building end-to-end data pipelines and data warehouses for banking and enterprise clients: ETL/ELT design, incremental loads, Change Data Capture (CDC), SCD Type 2, data quality and reject handling, medallion architecture (Bronze/Silver/Gold), and streaming ingestion where the business need calls for it. My core stack is SQL, Talend (Qlik Talend Core Certified), and Tableau Server administration (high-availability clusters); I have also used Kafka, Airflow, Docker, and Alteryx as supporting tools to solve specific delivery problems alongside my main work — the engineering patterns transfer across tools, from GUI ETL to code-based pipelines. I also bring strong BI delivery experience in Tableau and Power BI, turning raw data into dashboards that drive decisions.
 
 ## 👨‍💻 Professional Experience
 ### Power BI Developer (Professional Training)
