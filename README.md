@@ -1,4 +1,4 @@
-## Hi there 👋 I'm AbdEl-Rhman Ashraf Mohamad - Data Engineer | ETL & Data Integration | Data Analysis & Visualization
+## Hi there 👋 I'm AbdEl-Rhman Ashraf Mohamad — Data Engineer | ETL/ELT, CDC & Data Warehousing | Banking BI
 
 <!--
 **AbdEl-RhmanMohamad/AbdEl-RhmanMohamad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 # 
 
 # 🔭About Me:
-I am a Data Engineer specializing in ETL and data integration with Talend and SQL, building data pipelines, data warehouses, and CDC/streaming workflows, with Tableau Server administration experience. I also have strong skills in data analysis and data visualization in Power BI and Tableau, transforming raw data into relevant reports and dashboards that provide actionable insights for businesses. Qlik Talend Core Data Integration Certified Developer; previously Microsoft Certified Fabric Analytics Engineer Associate.
+I am a Data Engineer building end-to-end data pipelines and data warehouses for banking and enterprise clients: ETL/ELT design, incremental loads, Change Data Capture (CDC), SCD Type 2, data quality and reject handling, medallion architecture (Bronze/Silver/Gold), and streaming ingestion with Kafka. My core stack is SQL, Talend (Qlik Talend Core Certified), and Tableau Server administration (high-availability clusters), with Airflow, Docker, and Alteryx in my toolkit — the engineering patterns transfer across tools, from GUI ETL to code-based pipelines. I also bring strong BI delivery experience in Tableau and Power BI, turning raw data into dashboards that drive decisions.
 
 ## 👨‍💻 Professional Experience
 ### Power BI Developer (Professional Training)
