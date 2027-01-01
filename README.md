@@ -33,7 +33,7 @@ Worldpanel by Numerator | Apr 2025 – Mar 2026, Egypt
 - Data production and quality for consumer panel data: validation, deduplication, and delivery pipelines.
 
 ### Data Analyst
-Croco IT | Dec 2024 – Sep 2025, Egypt
+Croco IT (Part-time from Apr 2025, alongside Worldpanel) | Dec 2024 – Sep 2025, Egypt
 
 - Data analysis and BI reporting: SQL, Power BI, and Tableau dashboards for business clients.
 
