@@ -20,10 +20,27 @@ Here are some ideas to get you started:
 I am a Data Engineer building end-to-end data pipelines and data warehouses for banking and enterprise clients: ETL/ELT design, incremental loads, Change Data Capture (CDC), SCD Type 2, data quality and reject handling, medallion architecture (Bronze/Silver/Gold), and streaming ingestion where the business need calls for it. My core stack is SQL, Talend (Qlik Talend Core Certified), and Tableau Server administration (high-availability clusters); I have also used Kafka, Airflow, Docker, and Alteryx as supporting tools to solve specific delivery problems alongside my main work — the engineering patterns transfer across tools, from GUI ETL to code-based pipelines. I also bring strong BI delivery experience in Tableau and Power BI, turning raw data into dashboards that drive decisions.
 
 ## 👨‍💻 Professional Experience
-### Power BI Developer (Professional Training)
-Information Technology Institute (ITI) | May 2024 – Present, Egypt
+### Data Engineer
+Dataplus Information Systems | Mar 2026 – Present, Egypt
 
-- Developed experience in designing and building databases and data warehouse models.
+- ETL/ELT and data integration with Talend for banking and enterprise BI clients.
+- Tableau Server administration: high-availability clusters, deployment, and on-site admin training.
+- Building AI/MCP tooling for Talend Studio to generate and validate ETL jobs from natural language.
+
+### Data Production Analyst
+Worldpanel by Numerator | Apr 2025 – Mar 2026, Egypt
+
+- Data production and quality for consumer panel data: validation, deduplication, and delivery pipelines.
+
+### Data Analyst
+Croco IT | Dec 2024 – Sep 2025, Egypt
+
+- Data analysis and BI reporting: SQL, Power BI, and Tableau dashboards for business clients.
+
+### Power BI Developer (Professional Training)
+Information Technology Institute (ITI) | May 2024 – Sep 2024, Egypt
+
+- Designed and built databases and data warehouse models.
 - Created interactive dashboards using MS Power BI and Tableau.
 - Designed ETL and data pipelines using SSIS.
 
